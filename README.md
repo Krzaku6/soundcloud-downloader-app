@@ -1,18 +1,18 @@
 # SoundCloud Downloader
 
-Program do pobierania playlist (i pojedynczych utworów) z SoundCloud do **MP3** albo **M4A**. Zapisuje tytuł, wykonawcę, okładkę, album (nazwa playlisty), numer utworu, gatunek i rok.
+Download SoundCloud playlists (and single tracks) to **MP3** or **M4A**. Keeps the title, artist, cover art, album (playlist name), track number, genre and year.
 
-## Pobierz
+## Download
 
-👉 **[SoundCloudDownloader.exe](https://github.com/Krzaku6/soundcloud-downloader-app/releases/latest/download/SoundCloudDownloader.exe)** (Windows, ok. 18 MB)
+👉 **[SoundCloudDownloader.exe](https://github.com/Krzaku6/soundcloud-downloader-app/releases/latest/download/SoundCloudDownloader.exe)** (Windows, about 19 MB)
 
-## Jak uruchomić
+## How to run
 
-1. Uruchom pobrany plik dwuklikiem. Nie trzeba instalować Pythona ani niczego innego.
-2. Jeśli Windows pokaże „System Windows ochronił ten komputer”, kliknij **Więcej informacji → Uruchom mimo to** (program nie ma płatnego podpisu cyfrowego).
-3. Wklej link do playlisty (albo kilka, każdy w osobnej linii), wybierz **MP3** lub **M4A** i kliknij **Pobierz**.
-4. Przy pierwszym pobieraniu program sam ściągnie ffmpeg (ok. 90 MB, jednorazowo).
+1. Double-click the downloaded file. No need to install Python or anything else.
+2. If Windows shows “Windows protected your PC”, click **More info → Run anyway** (the program has no paid code-signing certificate).
+3. Paste a playlist link (or several, one per line), choose **MP3** or **M4A** and click **Download**.
+4. On the first download the program fetches ffmpeg by itself (about 90 MB, one time only).
 
-Pliki trafiają do `Muzyka\SoundCloud\<nazwa playlisty>` i nazywają się `Wykonawca - Tytuł`. Ponowne pobranie tej samej playlisty ściąga tylko nowe utwory.
+Files are saved to `Music\SoundCloud\<playlist name>` and named `Artist - Title`. Downloading the same playlist again only fetches new tracks.
 
-Utwory Go+ i zablokowane w danym kraju SoundCloud udostępnia tylko jako 30-sekundowe podglądy, więc program je pomija.
+SoundCloud only offers 30-second previews of Go+ and region-blocked tracks, so the program skips them.
